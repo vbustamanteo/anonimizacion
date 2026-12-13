@@ -1,0 +1,12 @@
+# Carpeta de compilación y artefactos binarios
+build/
+*.o
+*.out
+*.exe
+
+# Archivos temporales de editores y del sistema
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
